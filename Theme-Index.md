@@ -29,3 +29,13 @@ Below are some theme examples. Please add your own to this list!
 * [sudodoki/reveal-cleaver-theme](http://github.com/sudodoki/reveal-cleaver-theme)
 
 ![reveal-cleaver-theme](https://i.cloudup.com/wlzisDLe32-1200x1200.png)
+
+* [sjaakvandenberg/cleaver-dark](https://github.com/sjaakvandenberg/cleaver-dark)
+
+![cleaver-dark](https://raw.githubusercontent.com/sjaakvandenberg/cleaver-dark/master/cleaver-dark.png)
+
+* [sjaakvandenberg/cleaver-light](https://github.com/sjaakvandenberg/cleaver-light)
+
+![cleaver-light](https://raw.githubusercontent.com/sjaakvandenberg/cleaver-light/master/cleaver-light.png)
+
+
