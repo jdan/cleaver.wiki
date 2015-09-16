@@ -22,7 +22,7 @@ Below are some theme examples. Please add your own to this list!
 
 ![cleaver-retro](https://i.cloudup.com/HLtcPJWJJl-1200x1200.png)
 
-* [matmuchrapna/cleaver-ribbon](http://github.com/matmuchrapna/cleaver-ribbon)
+* [iamstarkov/cleaver-ribbon](http://github.com/iamstarkov/cleaver-ribbon)
 
 ![cleaver-ribbon](https://i.cloudup.com/GECEx5BmxI-1200x1200.png)
 
