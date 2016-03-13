@@ -38,4 +38,6 @@ Below are some theme examples. Please add your own to this list!
 
 ![cleaver-light](https://raw.githubusercontent.com/sjaakvandenberg/cleaver-light/master/cleaver-light.png)
 
+* [select/cleaver-select-theme](https://github.com/select/cleaver-select-theme)
 
+![cleaver-select-theme](https://raw.githubusercontent.com/select/cleaver-select-theme/master/cleaver-select-theme.png)
