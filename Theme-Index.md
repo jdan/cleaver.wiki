@@ -41,3 +41,7 @@ Below are some theme examples. Please add your own to this list!
 * [select/cleaver-select-theme](https://github.com/select/cleaver-select-theme) (supports slide overview and fragments)
 
 ![cleaver-select-theme](https://raw.githubusercontent.com/select/cleaver-select-theme/master/cleaver-select-theme.png)
+
+* [tjex/cleaver-reflex](https://github.com/tjex/cleaver-reflex)
+
+![cleaver-reflex](https://raw.githubusercontent.com/tjex/cleaver-reflex/main/img/example-slide.png)
